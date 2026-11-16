@@ -1,0 +1,797 @@
+%PDF-1.4
+%‚„œ”
+4 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica-Bold
+>>
+endobj
+6 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica-Oblique
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Courier
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Courier-Bold
+>>
+endobj
+9 0 obj
+<<
+/Length 26822
+>>
+stream
+1.00 w [] 0 d
+1.000 1.000 1.000 rg
+0.00 0.00 1260.00 920.00 re f
+BT /F2 13.00 Tf 0.100 0.100 0.100 rg 25.00 898.00 Td (Library Management System) Tj ET
+BT /F1 8.50 Tf 0.300 0.300 0.300 rg 25.00 885.00 Td (Milestone 1 -- Design: UML class diagram \(Part A\)) Tj ET
+BT /F3 7.20 Tf 0.450 0.450 0.450 rg 25.00 873.00 Td (Dashed grey = optional RESERVE bonus \(designed in now) Tj ET
+BT /F3 7.20 Tf 0.450 0.450 0.450 rg 25.00 863.00 Td (so the core never has to be restructured\)) Tj ET
+1.00 w [] 0 d
+1.000 1.000 1.000 rg
+0.200 0.200 0.200 RG
+960.00 835.00 275.00 75.00 re B
+BT /F2 8.00 Tf 0.100 0.100 0.100 rg 968.00 898.00 Td (Legend) Tj ET
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+972.00 883.00 m 996.00 883.00 l S
+1.00 w [] 0 d
+1.000 1.000 1.000 rg
+0.150 0.150 0.150 RG
+1005.00 883.00 m 996.00 887.00 l 996.00 879.00 l h B
+BT /F1 6.80 Tf 0.200 0.200 0.200 rg 1010.00 880.00 Td (inheritance \(extends\)) Tj ET
+1.00 w
+[4 3] 0 d
+0.150 0.150 0.150 RG
+972.00 870.00 m 996.00 870.00 l S
+1.00 w [] 0 d
+1.000 1.000 1.000 rg
+0.150 0.150 0.150 RG
+1005.00 870.00 m 996.00 874.00 l 996.00 866.00 l h B
+BT /F1 6.80 Tf 0.200 0.200 0.200 rg 1010.00 867.00 Td (realization \(implements\)) Tj ET
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+972.00 857.00 m 1005.00 857.00 l S
+BT /F1 6.80 Tf 0.200 0.200 0.200 rg 1010.00 854.00 Td (association / uses \(navigable\)) Tj ET
+1.00 w
+[4 3] 0 d
+0.150 0.150 0.150 RG
+972.00 844.00 m 1005.00 844.00 l S
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+998.00 847.00 m 1005.00 844.00 l S
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+998.00 841.00 m 1005.00 844.00 l S
+BT /F1 6.80 Tf 0.200 0.200 0.200 rg 1010.00 841.00 Td (dependency \(<<uses>> / <<creates>>\)) Tj ET
+1.00 w [] 0 d
+0.150 0.150 0.150 rg
+0.150 0.150 0.150 RG
+1110.00 883.00 m 1115.00 886.50 l 1120.00 883.00 l 1115.00 879.50 l h B
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+1120.00 883.00 m 1145.00 883.00 l S
+BT /F1 6.80 Tf 0.200 0.200 0.200 rg 1150.00 880.00 Td (composition \(0..*\)) Tj ET
+1.00 w [] 0 d
+1.000 1.000 1.000 rg
+0.150 0.150 0.150 RG
+420.00 833.50 270.00 66.50 re B
+1.00 w [] 0 d
+0.950 0.950 0.950 rg
+0.150 0.150 0.150 RG
+420.00 880.00 270.00 20.00 re B
+BT /F2 9.50 Tf 0.050 0.050 0.050 rg 544.55 886.00 Td (Main) Tj ET
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+420.00 874.00 m 690.00 874.00 l S
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 426.00 864.00 Td (+ main\(args: String[]\): void) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 426.00 852.50 Td (- run\(\): void // read line -> handler.execute -> print) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 426.00 841.00 Td (// the ONE catch \(LibraryException\) -> "ERROR " + msg) Tj ET
+1.00 w [] 0 d
+1.000 0.980 0.900 rg
+0.150 0.150 0.150 RG
+375.00 696.00 360.00 124.00 re B
+1.00 w [] 0 d
+1.000 0.920 0.650 rg
+0.150 0.150 0.150 RG
+375.00 800.00 360.00 20.00 re B
+BT /F2 9.50 Tf 0.050 0.050 0.050 rg 518.42 806.00 Td (CommandHandler) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 381.00 790.00 Td (- library: Library) Tj ET
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+375.00 782.50 m 735.00 782.50 l S
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 381.00 772.50 Td (+ CommandHandler\(library: Library\)) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 381.00 761.00 Td (+ execute\(line: String\): List<String> // output lines) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 381.00 749.50 Td (- checkFieldCount\(parts: String[], n: int\): void) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 381.00 738.00 Td (- parseNonNegativeInt\(s: String\): int) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 381.00 726.50 Td (- formatReport\(rows: List<String>\): List<String> // NONE if empty) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 381.00 715.00 Td (// parses + validates input, calls ONE Library method,) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 381.00 703.50 Td (// formats output. Holds no business rules.) Tj ET
+1.00 w [] 0 d
+0.990 0.930 0.860 rg
+0.150 0.150 0.150 RG
+800.00 753.50 245.00 66.50 re B
+1.00 w [] 0 d
+0.980 0.800 0.650 rg
+0.150 0.150 0.150 RG
+800.00 800.00 245.00 20.00 re B
+BT /F2 9.50 Tf 0.050 0.050 0.050 rg 888.54 806.00 Td (MemberFactory) Tj ET
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+800.00 794.00 m 1045.00 794.00 l S
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 806.00 784.00 Td (+ create\(id, name, typeText\): Member) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 806.00 772.50 Td (// STUDENT | STAFF | FACULTY, else) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 806.00 761.00 Td (// throws InvalidInputException) Tj ET
+1.00 w [] 0 d
+1.000 0.980 0.900 rg
+0.150 0.150 0.150 RG
+400.00 441.00 310.00 239.00 re B
+1.00 w [] 0 d
+1.000 0.920 0.650 rg
+0.150 0.150 0.150 RG
+400.00 660.00 310.00 20.00 re B
+BT /F2 9.50 Tf 0.050 0.050 0.050 rg 536.71 666.00 Td (Library) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 406.00 650.00 Td (- items: Map<String, LibraryItem> // TreeMap by id) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 406.00 638.50 Td (- members: Map<String, Member>) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 406.00 627.00 Td (- activeLoans: Map<String, Loan> // key = itemId) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 406.00 615.50 Td (- today: int // starts at 0) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 406.00 604.00 Td (- reservations: Map<String, Deque<Member>> // bonus) Tj ET
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+400.00 596.50 m 710.00 596.50 l S
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 406.00 586.50 Td (+ addItem\(item: LibraryItem\): void) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 406.00 575.00 Td (+ addMember\(member: Member\): void) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 406.00 563.50 Td (+ borrow\(memberId: String, itemId: String\): int // dueDay) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 406.00 552.00 Td (+ returnItem\(itemId: String\): int // fine) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 406.00 540.50 Td (+ advance\(days: int\): void) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 406.00 529.00 Td (+ search\(text: String\): List<LibraryItem>) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 406.00 517.50 Td (+ getLoansOf\(memberId: String\): List<Loan>) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 406.00 506.00 Td (+ getOverdueLoans\(\): List<Loan>) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 406.00 494.50 Td (+ getAllItems\(\): List<LibraryItem>) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 406.00 483.00 Td (+ getLoanForItem\(itemId: String\): Loan) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 406.00 471.50 Td (- findItem\(id: String\): LibraryItem) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 406.00 460.00 Td (- findMember\(id: String\): Member) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 406.00 448.50 Td (+ reserve\(memberId: String, itemId: String\): void // bonus) Tj ET
+1.00 w [] 0 d
+0.990 0.950 0.950 rg
+0.150 0.150 0.150 RG
+240.00 820.50 115.00 74.50 re B
+1.00 w [] 0 d
+0.970 0.810 0.800 rg
+0.150 0.150 0.150 RG
+240.00 867.00 115.00 28.00 re B
+BT /F3 7.50 Tf 0.250 0.250 0.250 rg 269.94 885.00 Td (<<enumeration>>) Tj ET
+BT /F2 9.00 Tf 0.050 0.050 0.050 rg 277.70 873.00 Td (ItemType) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 246.00 857.00 Td (BOOK) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 246.00 845.50 Td (MAGAZINE) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 246.00 834.00 Td (REFERENCE) Tj ET
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+240.00 826.50 m 355.00 826.50 l S
+1.00 w [] 0 d
+0.940 0.960 1.000 rg
+0.150 0.150 0.150 RG
+125.00 649.50 235.00 120.50 re B
+1.00 w [] 0 d
+0.780 0.850 0.970 rg
+0.150 0.150 0.150 RG
+125.00 742.00 235.00 28.00 re B
+BT /F3 7.50 Tf 0.250 0.250 0.250 rg 220.45 760.00 Td (<<abstract>>) Tj ET
+BT /F2 9.00 Tf 0.050 0.050 0.050 rg 215.28 748.00 Td (LibraryItem) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 131.00 732.00 Td (# id: String) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 131.00 720.50 Td (# title: String) Tj ET
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+125.00 713.00 m 360.00 713.00 l S
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 131.00 703.00 Td (# LibraryItem\(id: String, title: String\)) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 131.00 691.50 Td (+ getId\(\): String) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 131.00 680.00 Td (+ getTitle\(\): String) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 131.00 668.50 Td (+ getType\(\): ItemType {abstract}) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 131.00 657.00 Td (+ matchesTitle\(text: String\): boolean // case-insensitive contains) Tj ET
+1.00 w [] 0 d
+0.940 0.960 1.000 rg
+0.150 0.150 0.150 RG
+25.00 535.50 115.00 89.50 re B
+1.00 w [] 0 d
+0.780 0.850 0.970 rg
+0.150 0.150 0.150 RG
+25.00 605.00 115.00 20.00 re B
+BT /F2 9.50 Tf 0.050 0.050 0.050 rg 72.05 611.00 Td (Book) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 31.00 595.00 Td (- author: String) Tj ET
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+25.00 587.50 m 140.00 587.50 l S
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 31.00 577.50 Td (+ Book\(id, title, author\)) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 31.00 566.00 Td (+ getAuthor\(\): String) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 31.00 554.50 Td (+ getType\(\): ItemType) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 31.00 543.00 Td (+ getFinePerDay\(\): int // 2) Tj ET
+1.00 w [] 0 d
+0.940 0.960 1.000 rg
+0.150 0.150 0.150 RG
+148.00 535.50 115.00 89.50 re B
+1.00 w [] 0 d
+0.780 0.850 0.970 rg
+0.150 0.150 0.150 RG
+148.00 605.00 115.00 20.00 re B
+BT /F2 9.50 Tf 0.050 0.050 0.050 rg 184.60 611.00 Td (Magazine) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 154.00 595.00 Td (- issue: String) Tj ET
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+148.00 587.50 m 263.00 587.50 l S
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 154.00 577.50 Td (+ Magazine\(id, title, issue\)) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 154.00 566.00 Td (+ getIssue\(\): String) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 154.00 554.50 Td (+ getType\(\): ItemType) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 154.00 543.00 Td (+ getFinePerDay\(\): int // 1) Tj ET
+1.00 w [] 0 d
+0.940 0.960 1.000 rg
+0.150 0.150 0.150 RG
+270.00 547.00 115.00 78.00 re B
+1.00 w [] 0 d
+0.780 0.850 0.970 rg
+0.150 0.150 0.150 RG
+270.00 605.00 115.00 20.00 re B
+BT /F2 9.50 Tf 0.050 0.050 0.050 rg 293.54 611.00 Td (ReferenceBook) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 276.00 595.00 Td (- author: String) Tj ET
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+270.00 587.50 m 385.00 587.50 l S
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 276.00 577.50 Td (+ ReferenceBook\(id, title, author\)) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 276.00 566.00 Td (+ getAuthor\(\): String) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 276.00 554.50 Td (+ getType\(\): ItemType) Tj ET
+1.00 w [] 0 d
+0.940 0.960 1.000 rg
+0.150 0.150 0.150 RG
+45.00 428.50 185.00 51.50 re B
+1.00 w [] 0 d
+0.780 0.850 0.970 rg
+0.150 0.150 0.150 RG
+45.00 452.00 185.00 28.00 re B
+BT /F3 7.50 Tf 0.250 0.250 0.250 rg 113.61 470.00 Td (<<interface>>) Tj ET
+BT /F2 9.00 Tf 0.050 0.050 0.050 rg 112.75 458.00 Td (Borrowable) Tj ET
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+45.00 446.00 m 230.00 446.00 l S
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 51.00 436.00 Td (+ getFinePerDay\(\): int) Tj ET
+1.00 w [] 0 d
+0.990 0.930 0.860 rg
+0.150 0.150 0.150 RG
+790.00 533.50 275.00 181.50 re B
+1.00 w [] 0 d
+0.980 0.800 0.650 rg
+0.150 0.150 0.150 RG
+790.00 695.00 275.00 20.00 re B
+BT /F2 9.50 Tf 0.050 0.050 0.050 rg 911.83 701.00 Td (Member) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 796.00 685.00 Td (- id: String) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 796.00 673.50 Td (- name: String) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 796.00 662.00 Td (- loans: List<Loan>) Tj ET
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+790.00 654.50 m 1065.00 654.50 l S
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 796.00 644.50 Td (# Member\(id: String, name: String\)) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 796.00 633.00 Td (+ getId\(\): String) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 796.00 621.50 Td (+ getName\(\): String) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 796.00 610.00 Td (+ getLoans\(\): List<Loan>) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 796.00 598.50 Td (+ getMaxItems\(\): int {abstract}) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 796.00 587.00 Td (+ getLoanPeriodDays\(\): int {abstract}) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 796.00 575.50 Td (+ addLoan\(loan: Loan\): void) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 796.00 564.00 Td (+ removeLoan\(loan: Loan\): void) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 796.00 552.50 Td (+ hasReachedLimit\(\): boolean // loans.size\(\) >= getMaxItems\(\)) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 796.00 541.00 Td (+ holdsItem\(itemId: String\): boolean // bonus) Tj ET
+1.00 w [] 0 d
+0.990 0.930 0.860 rg
+0.150 0.150 0.150 RG
+735.00 423.50 140.00 66.50 re B
+1.00 w [] 0 d
+0.980 0.800 0.650 rg
+0.150 0.150 0.150 RG
+735.00 470.00 140.00 20.00 re B
+BT /F2 9.50 Tf 0.050 0.050 0.050 rg 786.71 476.00 Td (Student) Tj ET
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+735.00 464.00 m 875.00 464.00 l S
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 741.00 454.00 Td (+ Student\(id, name\)) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 741.00 442.50 Td (+ getMaxItems\(\): int // 3) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 741.00 431.00 Td (+ getLoanPeriodDays\(\): int // 14) Tj ET
+1.00 w [] 0 d
+0.990 0.930 0.860 rg
+0.150 0.150 0.150 RG
+890.00 423.50 140.00 66.50 re B
+1.00 w [] 0 d
+0.980 0.800 0.650 rg
+0.150 0.150 0.150 RG
+890.00 470.00 140.00 20.00 re B
+BT /F2 9.50 Tf 0.050 0.050 0.050 rg 946.94 476.00 Td (Staff) Tj ET
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+890.00 464.00 m 1030.00 464.00 l S
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 896.00 454.00 Td (+ Staff\(id, name\)) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 896.00 442.50 Td (+ getMaxItems\(\): int // 4) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 896.00 431.00 Td (+ getLoanPeriodDays\(\): int // 21) Tj ET
+1.00 w [] 0 d
+0.990 0.930 0.860 rg
+0.150 0.150 0.150 RG
+1045.00 423.50 140.00 66.50 re B
+1.00 w [] 0 d
+0.980 0.800 0.650 rg
+0.150 0.150 0.150 RG
+1045.00 470.00 140.00 20.00 re B
+BT /F2 9.50 Tf 0.050 0.050 0.050 rg 1096.71 476.00 Td (Faculty) Tj ET
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+1045.00 464.00 m 1185.00 464.00 l S
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 1051.00 454.00 Td (+ Faculty\(id, name\)) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 1051.00 442.50 Td (+ getMaxItems\(\): int // 5) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 1051.00 431.00 Td (+ getLoanPeriodDays\(\): int // 30) Tj ET
+1.00 w [] 0 d
+1.000 1.000 1.000 rg
+0.150 0.150 0.150 RG
+385.00 205.00 335.00 170.00 re B
+1.00 w [] 0 d
+1.000 0.980 0.900 rg
+0.150 0.150 0.150 RG
+385.00 355.00 335.00 20.00 re B
+BT /F2 9.50 Tf 0.050 0.050 0.050 rg 542.05 361.00 Td (Loan) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 391.00 345.00 Td (- item: LibraryItem) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 391.00 333.50 Td (- member: Member) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 391.00 322.00 Td (- borrowDay: int) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 391.00 310.50 Td (- dueDay: int) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 391.00 299.00 Td (- finePerDay: int // copied from Borrowable at borrow time) Tj ET
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+385.00 291.50 m 720.00 291.50 l S
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 391.00 281.50 Td (+ Loan\(item, member, borrowDay, dueDay, finePerDay\)) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 391.00 270.00 Td (+ getItem\(\): LibraryItem) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 391.00 258.50 Td (+ getMember\(\): Member) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 391.00 247.00 Td (+ getDueDay\(\): int) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 391.00 235.50 Td (+ isOverdue\(today: int\): boolean // today > dueDay) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 391.00 224.00 Td (+ daysLate\(today: int\): int // max\(0, today - dueDay\)) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 391.00 212.50 Td (+ calculateFine\(today: int\): int // daysLate * finePerDay) Tj ET
+1.00 w [] 0 d
+0.990 0.950 0.950 rg
+0.150 0.150 0.150 RG
+435.00 122.00 235.00 78.00 re B
+1.00 w [] 0 d
+0.970 0.810 0.800 rg
+0.150 0.150 0.150 RG
+435.00 180.00 235.00 20.00 re B
+BT /F2 9.50 Tf 0.050 0.050 0.050 rg 510.70 186.00 Td (LibraryException) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 441.00 170.00 Td (+ LibraryException\(message: String\)) Tj ET
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+435.00 162.50 m 670.00 162.50 l S
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 441.00 152.50 Td (extends Exception \(checked\) ; base class so Main) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 441.00 141.00 Td (catches ONCE. Thrown by Library, CommandHandler,) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 441.00 129.50 Td (MemberFactory. Caught only in Main.run\(\)) Tj ET
+1.00 w [] 0 d
+0.990 0.950 0.950 rg
+0.150 0.150 0.150 RG
+25.00 28.50 170.00 66.50 re B
+1.00 w [] 0 d
+0.970 0.810 0.800 rg
+0.150 0.150 0.150 RG
+25.00 75.00 170.00 20.00 re B
+BT /F2 9.50 Tf 0.050 0.050 0.050 rg 55.14 81.00 Td (ItemNotFoundException) Tj ET
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+25.00 69.00 m 195.00 69.00 l S
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 31.00 59.00 Td (msg: item <id> not found) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 31.00 47.50 Td (+ ItemNotFoundException\(id\)) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 31.00 36.00 Td (thrown in: Library.findItem\(\)) Tj ET
+1.00 w [] 0 d
+0.990 0.950 0.950 rg
+0.150 0.150 0.150 RG
+205.00 28.50 170.00 66.50 re B
+1.00 w [] 0 d
+0.970 0.810 0.800 rg
+0.150 0.150 0.150 RG
+205.00 75.00 170.00 20.00 re B
+BT /F2 9.50 Tf 0.050 0.050 0.050 rg 229.91 81.00 Td (MemberNotFoundException) Tj ET
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+205.00 69.00 m 375.00 69.00 l S
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 211.00 59.00 Td (msg: member <id> not found) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 211.00 47.50 Td (+ MemberNotFoundException\(id\)) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 211.00 36.00 Td (thrown in: Library.findMember\(\)) Tj ET
+1.00 w [] 0 d
+0.990 0.950 0.950 rg
+0.150 0.150 0.150 RG
+385.00 17.00 170.00 78.00 re B
+1.00 w [] 0 d
+0.970 0.810 0.800 rg
+0.150 0.150 0.150 RG
+385.00 75.00 170.00 20.00 re B
+BT /F2 9.50 Tf 0.050 0.050 0.050 rg 404.69 81.00 Td (ItemNotAvailableException) Tj ET
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+385.00 69.00 m 555.00 69.00 l S
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 391.00 59.00 Td (msg: <id> is on loan) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 391.00 47.50 Td ( <id> cannot be borrowed) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 391.00 36.00 Td (+ ItemNotAvailableException\(msg\)) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 391.00 24.50 Td (thrown in: Library.borrow\(\)) Tj ET
+1.00 w [] 0 d
+0.990 0.950 0.950 rg
+0.150 0.150 0.150 RG
+565.00 28.50 175.00 66.50 re B
+1.00 w [] 0 d
+0.970 0.810 0.800 rg
+0.150 0.150 0.150 RG
+565.00 75.00 175.00 20.00 re B
+BT /F2 9.50 Tf 0.050 0.050 0.050 rg 579.35 81.00 Td (BorrowLimitExceededException) Tj ET
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+565.00 69.00 m 740.00 69.00 l S
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 571.00 59.00 Td (msg: <memberId> has reached the limit of <max>) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 571.00 47.50 Td (+ BorrowLimitExceededException\(memberId, max\)) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 571.00 36.00 Td (thrown in: Library.borrow\(\)) Tj ET
+1.00 w [] 0 d
+0.990 0.950 0.950 rg
+0.150 0.150 0.150 RG
+750.00 28.50 165.00 66.50 re B
+1.00 w [] 0 d
+0.970 0.810 0.800 rg
+0.150 0.150 0.150 RG
+750.00 75.00 165.00 20.00 re B
+BT /F2 9.50 Tf 0.050 0.050 0.050 rg 775.02 81.00 Td (ItemNotOnLoanException) Tj ET
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+750.00 69.00 m 915.00 69.00 l S
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 756.00 59.00 Td (msg: <id> is not on loan) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 756.00 47.50 Td (+ ItemNotOnLoanException\(id\)) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 756.00 36.00 Td (thrown in: Library.returnItem\(\)) Tj ET
+1.00 w [] 0 d
+0.990 0.950 0.950 rg
+0.150 0.150 0.150 RG
+925.00 -6.00 160.00 101.00 re B
+1.00 w [] 0 d
+0.970 0.810 0.800 rg
+0.150 0.150 0.150 RG
+925.00 75.00 160.00 20.00 re B
+BT /F2 9.50 Tf 0.050 0.050 0.050 rg 950.14 81.00 Td (InvalidInputException) Tj ET
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+925.00 69.00 m 1085.00 69.00 l S
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 931.00 59.00 Td (msg: invalid command / wrong field count) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 931.00 47.50 Td (invalid number / member type / empty /) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 931.00 36.00 Td (duplicate id \(wording: confirm w/ TA\)) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 931.00 24.50 Td (+ InvalidInputException\(msg\)) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 931.00 13.00 Td (thrown in: CommandHandler, MemberFactory,) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 931.00 1.50 Td (Library.addItem/addMember) Tj ET
+1.00 w [] 0 d
+1.000 1.000 1.000 rg
+0.500 0.500 0.500 RG
+1095.00 5.50 145.00 89.50 re B
+1.00 w [] 0 d
+0.950 0.950 0.950 rg
+0.500 0.500 0.500 RG
+1095.00 75.00 145.00 20.00 re B
+BT /F2 9.50 Tf 0.050 0.050 0.050 rg 1089.12 81.00 Td (ReservationNotAllowedException) Tj ET
+1.00 w
+[] 0 d
+0.500 0.500 0.500 RG
+1095.00 69.00 m 1240.00 69.00 l S
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 1101.00 59.00 Td (msg: <id> is available) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 1101.00 47.50 Td (<memberId> already has <id>) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 1101.00 36.00 Td (<memberId> already reserved <id>) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 1101.00 24.50 Td (+ ReservationNotAllowedException\(msg\)) Tj ET
+BT /F1 7.20 Tf 0.100 0.100 0.100 rg 1101.00 13.00 Td (thrown in: Library.reserve\(\) // bonus) Tj ET
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+555.00 833.50 m 555.00 820.00 l S
+1.00 w
+[4 3] 0 d
+0.150 0.150 0.150 RG
+735.00 758.00 m 800.00 786.75 l S
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+792.38 786.66 m 800.00 786.75 l S
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+794.81 781.17 m 800.00 786.75 l S
+BT /F3 7.00 Tf 0.250 0.250 0.250 rg 804.00 790.75 Td (<<uses>>) Tj ET
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+555.00 696.00 m 555.00 680.00 l S
+BT /F3 7.00 Tf 0.250 0.250 0.250 rg 559.00 684.00 Td (library) Tj ET
+1.00 w
+[4 3] 0 d
+0.150 0.150 0.150 RG
+922.50 753.50 m 927.50 715.00 l S
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+929.57 722.33 m 927.50 715.00 l S
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+923.62 721.56 m 927.50 715.00 l S
+BT /F3 7.00 Tf 0.250 0.250 0.250 rg 931.50 719.00 Td (<<creates>>) Tj ET
+1.00 w
+[4 3] 0 d
+0.150 0.150 0.150 RG
+242.50 770.00 m 297.50 820.50 l S
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+290.31 817.98 m 297.50 820.50 l S
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+294.37 813.56 m 297.50 820.50 l S
+BT /F3 7.00 Tf 0.250 0.250 0.250 rg 301.50 824.50 Td (<<uses>>) Tj ET
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+82.50 625.00 m 82.50 640.00 l 202.50 640.00 l 202.50 640.50 l S
+1.00 w [] 0 d
+1.000 1.000 1.000 rg
+0.150 0.150 0.150 RG
+202.50 649.50 m 198.50 640.50 l 206.50 640.50 l h B
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+205.50 625.00 m 235.00 644.53 l S
+1.00 w [] 0 d
+1.000 1.000 1.000 rg
+0.150 0.150 0.150 RG
+242.50 649.50 m 232.79 647.87 l 237.20 641.20 l h B
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+327.50 625.00 m 327.50 640.00 l 282.50 640.00 l 282.50 640.50 l S
+1.00 w [] 0 d
+1.000 1.000 1.000 rg
+0.150 0.150 0.150 RG
+282.50 649.50 m 278.50 640.50 l 286.50 640.50 l h B
+1.00 w
+[4 3] 0 d
+0.150 0.150 0.150 RG
+82.50 535.50 m 82.50 510.00 l 107.50 510.00 l 107.50 489.00 l S
+1.00 w [] 0 d
+1.000 1.000 1.000 rg
+0.150 0.150 0.150 RG
+107.50 480.00 m 111.50 489.00 l 103.50 489.00 l h B
+1.00 w
+[4 3] 0 d
+0.150 0.150 0.150 RG
+205.50 535.50 m 205.50 510.00 l 167.50 510.00 l 167.50 489.00 l S
+1.00 w [] 0 d
+1.000 1.000 1.000 rg
+0.150 0.150 0.150 RG
+167.50 480.00 m 171.50 489.00 l 163.50 489.00 l h B
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+805.00 490.00 m 805.00 525.00 l 887.50 525.00 l 887.50 524.50 l S
+1.00 w [] 0 d
+1.000 1.000 1.000 rg
+0.150 0.150 0.150 RG
+887.50 533.50 m 883.50 524.50 l 891.50 524.50 l h B
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+960.00 490.00 m 932.89 526.29 l S
+1.00 w [] 0 d
+1.000 1.000 1.000 rg
+0.150 0.150 0.150 RG
+927.50 533.50 m 929.68 523.90 l 936.09 528.68 l h B
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+1115.00 490.00 m 1115.00 525.00 l 967.50 525.00 l 967.50 524.50 l S
+1.00 w [] 0 d
+1.000 1.000 1.000 rg
+0.150 0.150 0.150 RG
+967.50 533.50 m 963.50 524.50 l 971.50 524.50 l h B
+1.00 w [] 0 d
+0.150 0.150 0.150 rg
+0.150 0.150 0.150 RG
+400.00 655.00 m 395.00 651.50 l 390.00 655.00 l 395.00 658.50 l h B
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+390.00 655.00 m 360.00 655.00 l S
+BT /F1 7.50 Tf 0.100 0.100 0.100 rg 404.00 659.00 Td (1) Tj ET
+BT /F1 7.50 Tf 0.100 0.100 0.100 rg 344.00 659.00 Td (0..*) Tj ET
+BT /F3 7.00 Tf 0.250 0.250 0.250 rg 330.00 659.00 Td (items) Tj ET
+1.00 w [] 0 d
+0.150 0.150 0.150 rg
+0.150 0.150 0.150 RG
+710.00 630.00 m 715.00 633.50 l 720.00 630.00 l 715.00 626.50 l h B
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+720.00 630.00 m 790.00 630.00 l S
+BT /F1 7.50 Tf 0.100 0.100 0.100 rg 714.00 634.00 Td (1) Tj ET
+BT /F1 7.50 Tf 0.100 0.100 0.100 rg 774.00 634.00 Td (0..*) Tj ET
+BT /F3 7.00 Tf 0.250 0.250 0.250 rg 810.00 634.00 Td (members) Tj ET
+1.00 w [] 0 d
+0.150 0.150 0.150 rg
+0.150 0.150 0.150 RG
+555.00 441.00 m 558.31 435.87 l 554.62 431.01 l 551.31 436.14 l h B
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+554.62 431.01 m 552.50 375.00 l S
+BT /F1 7.50 Tf 0.100 0.100 0.100 rg 559.00 445.00 Td (1) Tj ET
+BT /F1 7.50 Tf 0.100 0.100 0.100 rg 536.50 379.00 Td (0..*) Tj ET
+BT /F3 7.00 Tf 0.250 0.250 0.250 rg 558.50 350.00 Td (activeLoans: 0..*) Tj ET
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+385.00 290.00 m 300.00 290.00 l 300.00 640.00 l 659.50 640.00 l S
+BT /F1 7.50 Tf 0.100 0.100 0.100 rg 363.00 294.00 Td (0..1) Tj ET
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+720.00 290.00 m 760.00 290.00 l 760.00 600.00 l 790.00 600.00 l S
+BT /F1 7.50 Tf 0.100 0.100 0.100 rg 724.00 294.00 Td (0..*) Tj ET
+BT /F1 7.50 Tf 0.100 0.100 0.100 rg 776.00 604.00 Td (1) Tj ET
+BT /F3 7.00 Tf 0.250 0.250 0.250 rg 725.00 604.00 Td (member) Tj ET
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+110.00 95.00 m 110.00 125.00 l 492.50 125.00 l 492.50 131.00 l S
+1.00 w [] 0 d
+1.000 1.000 1.000 rg
+0.150 0.150 0.150 RG
+492.50 122.00 m 496.50 131.00 l 488.50 131.00 l h B
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+290.00 95.00 m 290.00 125.00 l 512.50 125.00 l 512.50 131.00 l S
+1.00 w [] 0 d
+1.000 1.000 1.000 rg
+0.150 0.150 0.150 RG
+512.50 122.00 m 516.50 131.00 l 508.50 131.00 l h B
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+470.00 95.00 m 470.00 125.00 l 532.50 125.00 l 532.50 131.00 l S
+1.00 w [] 0 d
+1.000 1.000 1.000 rg
+0.150 0.150 0.150 RG
+532.50 122.00 m 536.50 131.00 l 528.50 131.00 l h B
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+652.50 95.00 m 652.50 125.00 l 552.50 125.00 l 552.50 131.00 l S
+1.00 w [] 0 d
+1.000 1.000 1.000 rg
+0.150 0.150 0.150 RG
+552.50 122.00 m 556.50 131.00 l 548.50 131.00 l h B
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+832.50 95.00 m 832.50 125.00 l 572.50 125.00 l 572.50 131.00 l S
+1.00 w [] 0 d
+1.000 1.000 1.000 rg
+0.150 0.150 0.150 RG
+572.50 122.00 m 576.50 131.00 l 568.50 131.00 l h B
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+1005.00 95.00 m 1005.00 125.00 l 592.50 125.00 l 592.50 131.00 l S
+1.00 w [] 0 d
+1.000 1.000 1.000 rg
+0.150 0.150 0.150 RG
+592.50 122.00 m 596.50 131.00 l 588.50 131.00 l h B
+1.00 w
+[] 0 d
+0.150 0.150 0.150 RG
+1167.50 95.00 m 1167.50 125.00 l 612.50 125.00 l 612.50 131.00 l S
+1.00 w [] 0 d
+1.000 1.000 1.000 rg
+0.150 0.150 0.150 RG
+612.50 122.00 m 616.50 131.00 l 608.50 131.00 l h B
+endstream
+endobj
+3 0 obj
+<<
+/Type /Page
+/MediaBox [0 0 1260 920]
+/Resources <<
+/Font <<
+/F1 4 0 R
+/F2 5 0 R
+/F3 6 0 R
+/F4 7 0 R
+/F5 8 0 R
+>>
+>>
+/Contents 9 0 R
+/Parent 2 0 R
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Kids [3 0 R]
+/Count 1
+>>
+endobj
+1 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+10 0 obj
+<<
+/Producer (iLovePDF)
+/ModDate (D:20261116165526Z)
+>>
+endobj
+xref
+0 11
+0000000000 65535 f
+0000027478 00000 n
+0000027421 00000 n
+0000027254 00000 n
+0000000015 00000 n
+0000000085 00000 n
+0000000160 00000 n
+0000000238 00000 n
+0000000306 00000 n
+0000000379 00000 n
+0000027527 00000 n
+trailer
+<<
+/Size 11
+/Root 1 0 R
+/Info 10 0 R
+/ID [<0EAA53451ED287223E69123ADA160880> <5B01F4279EDA0D137C78CCDDEE4026BE>]
+>>
+startxref
+27599
+%%EOF
