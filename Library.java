@@ -45,6 +45,24 @@ public class Library {
         return activeLoans.get(itemId);
     }
 
+    public int borrow(String memberId, String itemId) throws Exception {
+        Member member = findMember(memberId);
+        LibraryItem item = findItem(itemId);
+
+        int dueDay = today + member.getLoanPeriodDays();
+        int fineRate = ((Borrowable) item).getFinePerDay();
+        Loan loan = new Loan(item, member, today, dueDay, fineRate);
+        activeLoans.put(itemId, loan);
+        member.addLoan(loan);
+        return dueDay;
+    }
+
+    public int returnItem(String itemId) throws Exception {
+        Loan loan = activeLoans.remove(itemId);
+        loan.getMember().removeLoan(loan);
+        return loan.calculateFine(today);
+    }
+
     public LibraryItem findItem(String id) {
         return items.get(id);
     }

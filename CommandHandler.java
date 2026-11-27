@@ -35,6 +35,16 @@ public class CommandHandler {
                 library.addMember(parts[1], parts[2], parts[3]);
                 return List.of("OK");
 
+            case "BORROW": {
+                int dueDay = library.borrow(parts[1], parts[2]);
+                return List.of("OK due on day " + dueDay);
+            }
+
+            case "RETURN": {
+                int fine = library.returnItem(parts[1]);
+                return List.of("OK fine " + fine);
+            }
+
             case "INVENTORY": {
                 Collection<LibraryItem> allItems = library.getAllItems();
                 if (allItems.isEmpty()) {
