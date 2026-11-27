@@ -45,9 +45,28 @@ public class Library {
         return activeLoans.get(itemId);
     }
 
-    public int borrow(String memberId, String itemId) throws Exception {
+    public int borrow(String memberId, String itemId) throws LibraryException {
         Member member = findMember(memberId);
+        if (member == null) {
+            throw new MemberNotFoundException(memberId);
+        }
+
         LibraryItem item = findItem(itemId);
+        if (item == null) {
+            throw new ItemNotFoundException(itemId);
+        }
+
+        if (!item.isBorrowable()) {
+            throw ItemNotAvailableException.notBorrowable(itemId);
+        }
+
+        if (activeLoans.containsKey(itemId)) {
+            throw ItemNotAvailableException.onLoan(itemId);
+        }
+
+        if (member.hasReachedLimit()) {
+            throw new BorrowLimitExceededException(memberId, member.getMaxItems());
+        }
 
         int dueDay = today + member.getLoanPeriodDays();
         int fineRate = ((Borrowable) item).getFinePerDay();
@@ -57,8 +76,17 @@ public class Library {
         return dueDay;
     }
 
-    public int returnItem(String itemId) throws Exception {
+    public int returnItem(String itemId) throws LibraryException {
+        LibraryItem item = findItem(itemId);
+        if (item == null) {
+            throw new ItemNotFoundException(itemId);
+        }
+
         Loan loan = activeLoans.remove(itemId);
+        if (loan == null) {
+            throw new ItemNotOnLoanException(itemId);
+        }
+
         loan.getMember().removeLoan(loan);
         return loan.calculateFine(today);
     }

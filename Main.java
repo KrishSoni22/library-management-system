@@ -17,7 +17,7 @@ public class Main {
                 for (String outLine : output) {
                     System.out.println(outLine);
                 }
-            } catch (Exception e) {
+            } catch (LibraryException e) {
                 System.out.println("ERROR " + e.getMessage());
             }
         }

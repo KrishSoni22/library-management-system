@@ -10,7 +10,7 @@ public class CommandHandler {
         this.library = library;
     }
 
-    public List<String> execute(String line) throws Exception {
+    public List<String> execute(String line) throws LibraryException {
         if (line == null || line.trim().isEmpty()) {
             return Collections.emptyList();
         }
