@@ -45,6 +45,12 @@ public class CommandHandler {
                 return List.of("OK fine " + fine);
             }
 
+            case "ADVANCE": {
+                int days = Integer.parseInt(parts[1]);
+                library.advance(days);
+                return List.of("OK today is day " + library.getToday());
+            }
+
             case "INVENTORY": {
                 Collection<LibraryItem> allItems = library.getAllItems();
                 if (allItems.isEmpty()) {
