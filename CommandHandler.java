@@ -1,0 +1,63 @@
+import java.util.ArrayList;
+import java.util.Collection;
+import java.util.Collections;
+import java.util.List;
+
+public class CommandHandler {
+    private final Library library;
+
+    public CommandHandler(Library library) {
+        this.library = library;
+    }
+
+    public List<String> execute(String line) throws Exception {
+        if (line == null || line.trim().isEmpty()) {
+            return Collections.emptyList();
+        }
+
+        String[] parts = line.split("\\|", -1);
+        String command = parts[0].trim();
+
+        switch (command) {
+            case "ADD_BOOK":
+                library.addBook(parts[1], parts[2], parts[3]);
+                return List.of("OK");
+
+            case "ADD_MAGAZINE":
+                library.addMagazine(parts[1], parts[2], parts[3]);
+                return List.of("OK");
+
+            case "ADD_REFERENCE":
+                library.addReferenceBook(parts[1], parts[2], parts[3]);
+                return List.of("OK");
+
+            case "ADD_MEMBER":
+                library.addMember(parts[1], parts[2], parts[3]);
+                return List.of("OK");
+
+            case "INVENTORY": {
+                Collection<LibraryItem> allItems = library.getAllItems();
+                if (allItems.isEmpty()) {
+                    return List.of("NONE");
+                }
+                List<String> output = new ArrayList<>();
+                for (LibraryItem item : allItems) {
+                    Loan loan = library.getLoanForItem(item.getId());
+                    String status;
+                    if (loan != null) {
+                        status = "ON_LOAN|" + loan.getMember().getId();
+                    } else if (!item.isBorrowable()) {
+                        status = "NOT_BORROWABLE";
+                    } else {
+                        status = "AVAILABLE";
+                    }
+                    output.add(item.getId() + "|" + item.getType() + "|" + status);
+                }
+                return output;
+            }
+
+            default:
+                throw new UnsupportedOperationException("Unknown command in Step 8: " + command);
+        }
+    }
+}
