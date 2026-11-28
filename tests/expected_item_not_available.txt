@@ -1,0 +1,7 @@
+OK
+OK
+OK
+OK
+ERROR R1 cannot be borrowed
+OK due on day 14
+ERROR B1 is on loan

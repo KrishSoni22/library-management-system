@@ -1,0 +1,3 @@
+ADD_BOOK|B1|Algorithms|Cormen
+BORROW|M999|B1
+LOANS|M999
