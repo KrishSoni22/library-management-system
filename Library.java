@@ -24,21 +24,28 @@ public class Library {
         this.today += days;
     }
 
+    public void addItem(LibraryItem item) {
+        items.put(item.getId(), item);
+    }
+
     public void addBook(String id, String title, String author) {
-        items.put(id, new Book(id, title, author));
+        addItem(new Book(id, title, author));
     }
 
     public void addMagazine(String id, String title, String issue) {
-        items.put(id, new Magazine(id, title, issue));
+        addItem(new Magazine(id, title, issue));
     }
 
     public void addReferenceBook(String id, String title, String author) {
-        items.put(id, new ReferenceBook(id, title, author));
+        addItem(new ReferenceBook(id, title, author));
+    }
+
+    public void addMember(Member member) {
+        members.put(member.getId(), member);
     }
 
     public void addMember(String id, String name, String type) {
-        Member member = MemberFactory.create(id, name, type);
-        members.put(id, member);
+        addMember(MemberFactory.create(id, name, type));
     }
 
     public List<LibraryItem> search(String text) {
@@ -48,7 +55,7 @@ public class Library {
                 results.add(item);
             }
         }
-        results.sort(java.util.Comparator.comparing(LibraryItem::getTitle)
+        results.sort(java.util.Comparator.comparing(LibraryItem::getTitle, String.CASE_INSENSITIVE_ORDER)
                 .thenComparing(LibraryItem::getId));
         return results;
     }

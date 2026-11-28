@@ -119,7 +119,7 @@ public class CommandHandler {
             }
 
             default:
-                throw new UnsupportedOperationException("Unknown command: " + command);
+                throw new InvalidInputException("Unknown command: " + command);
         }
     }
 }

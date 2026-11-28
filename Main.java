@@ -3,6 +3,10 @@ import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
+        new Main().run();
+    }
+
+    public void run() {
         Library library = new Library();
         CommandHandler handler = new CommandHandler(library);
         Scanner scanner = new Scanner(System.in);
