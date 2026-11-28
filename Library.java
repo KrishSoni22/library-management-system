@@ -37,6 +37,41 @@ public class Library {
         members.put(id, member);
     }
 
+    public List<LibraryItem> search(String text) {
+        List<LibraryItem> results = new ArrayList<>();
+        for (LibraryItem item : items.values()) {
+            if (item.matchesTitle(text)) {
+                results.add(item);
+            }
+        }
+        results.sort(java.util.Comparator.comparing(LibraryItem::getTitle)
+                .thenComparing(LibraryItem::getId));
+        return results;
+    }
+
+    public List<Loan> getLoansOf(String memberId) throws LibraryException {
+        Member member = findMember(memberId);
+        if (member == null) {
+            throw new MemberNotFoundException(memberId);
+        }
+        List<Loan> memberLoans = new ArrayList<>(member.getLoans());
+        memberLoans.sort(java.util.Comparator.comparingInt(Loan::getDueDay)
+                .thenComparing(l -> l.getItem().getId()));
+        return memberLoans;
+    }
+
+    public List<Loan> getOverdueLoans() {
+        List<Loan> overdue = new ArrayList<>();
+        for (Loan loan : activeLoans.values()) {
+            if (loan.isOverdue(today)) {
+                overdue.add(loan);
+            }
+        }
+        overdue.sort(java.util.Comparator.comparingInt((Loan l) -> l.daysLate(today)).reversed()
+                .thenComparing(l -> l.getItem().getId()));
+        return overdue;
+    }
+
     public Collection<LibraryItem> getAllItems() {
         return items.values();
     }

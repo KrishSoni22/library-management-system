@@ -51,6 +51,43 @@ public class CommandHandler {
                 return List.of("OK today is day " + library.getToday());
             }
 
+            case "SEARCH": {
+                List<LibraryItem> results = library.search(parts[1]);
+                if (results.isEmpty()) {
+                    return List.of("NONE");
+                }
+                List<String> output = new ArrayList<>();
+                for (LibraryItem item : results) {
+                    output.add(item.getId() + "|" + item.getType() + "|" + item.getTitle());
+                }
+                return output;
+            }
+
+            case "LOANS": {
+                List<Loan> loans = library.getLoansOf(parts[1]);
+                if (loans.isEmpty()) {
+                    return List.of("NONE");
+                }
+                List<String> output = new ArrayList<>();
+                for (Loan loan : loans) {
+                    output.add(loan.getItem().getId() + "|" + loan.getItem().getTitle() + "|" + loan.getDueDay());
+                }
+                return output;
+            }
+
+            case "OVERDUE": {
+                List<Loan> overdue = library.getOverdueLoans();
+                if (overdue.isEmpty()) {
+                    return List.of("NONE");
+                }
+                List<String> output = new ArrayList<>();
+                int today = library.getToday();
+                for (Loan loan : overdue) {
+                    output.add(loan.getItem().getId() + "|" + loan.getMember().getId() + "|" + loan.daysLate(today) + "|" + loan.calculateFine(today));
+                }
+                return output;
+            }
+
             case "INVENTORY": {
                 Collection<LibraryItem> allItems = library.getAllItems();
                 if (allItems.isEmpty()) {
