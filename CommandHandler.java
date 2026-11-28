@@ -41,14 +41,23 @@ public class CommandHandler {
             }
 
             case "RETURN": {
-                int fine = library.returnItem(parts[1]);
-                return List.of("OK fine " + fine);
+                ReturnResult res = library.returnItem(parts[1]);
+                if (res.isReissued()) {
+                    return List.of("OK fine " + res.getFine() + ", issued to " + res.getReissuedMemberId() + " due on day " + res.getReissuedDueDay());
+                } else {
+                    return List.of("OK fine " + res.getFine());
+                }
             }
 
             case "ADVANCE": {
                 int days = Integer.parseInt(parts[1]);
                 library.advance(days);
                 return List.of("OK today is day " + library.getToday());
+            }
+
+            case "RESERVE": {
+                library.reserve(parts[1], parts[2]);
+                return List.of("OK reserved");
             }
 
             case "SEARCH": {
@@ -110,7 +119,7 @@ public class CommandHandler {
             }
 
             default:
-                throw new UnsupportedOperationException("Unknown command in Step 8: " + command);
+                throw new UnsupportedOperationException("Unknown command: " + command);
         }
     }
 }

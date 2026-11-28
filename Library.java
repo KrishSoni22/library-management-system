@@ -1,6 +1,9 @@
+import java.util.ArrayDeque;
 import java.util.ArrayList;
 import java.util.Collection;
+import java.util.Deque;
 import java.util.HashMap;
+import java.util.Iterator;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
@@ -10,6 +13,7 @@ public class Library {
     private final Map<String, LibraryItem> items = new TreeMap<>();
     private final Map<String, Member> members = new LinkedHashMap<>();
     private final Map<String, Loan> activeLoans = new HashMap<>();
+    private final Map<String, Deque<Member>> reservations = new HashMap<>();
     private int today = 0;
 
     public int getToday() {
@@ -108,10 +112,16 @@ public class Library {
         Loan loan = new Loan(item, member, today, dueDay, fineRate);
         activeLoans.put(itemId, loan);
         member.addLoan(loan);
+
+        Deque<Member> queue = reservations.get(itemId);
+        if (queue != null) {
+            queue.removeIf(m -> m.getId().equals(memberId));
+        }
+
         return dueDay;
     }
 
-    public int returnItem(String itemId) throws LibraryException {
+    public ReturnResult returnItem(String itemId) throws LibraryException {
         LibraryItem item = findItem(itemId);
         if (item == null) {
             throw new ItemNotFoundException(itemId);
@@ -123,7 +133,62 @@ public class Library {
         }
 
         loan.getMember().removeLoan(loan);
-        return loan.calculateFine(today);
+        int fine = loan.calculateFine(today);
+
+        // Check if there are reservations for this item
+        Deque<Member> queue = reservations.get(itemId);
+        if (queue != null && !queue.isEmpty()) {
+            Iterator<Member> it = queue.iterator();
+            while (it.hasNext()) {
+                Member nextMember = it.next();
+                if (!nextMember.hasReachedLimit()) {
+                    it.remove();
+                    int dueDay = today + nextMember.getLoanPeriodDays();
+                    int fineRate = ((Borrowable) item).getFinePerDay();
+                    Loan newLoan = new Loan(item, nextMember, today, dueDay, fineRate);
+                    activeLoans.put(itemId, newLoan);
+                    nextMember.addLoan(newLoan);
+                    return new ReturnResult(fine, nextMember.getId(), dueDay);
+                }
+                // Members at their limit are skipped and stay in the queue
+            }
+        }
+
+        return new ReturnResult(fine);
+    }
+
+    public void reserve(String memberId, String itemId) throws LibraryException {
+        Member member = findMember(memberId);
+        if (member == null) {
+            throw new MemberNotFoundException(memberId);
+        }
+
+        LibraryItem item = findItem(itemId);
+        if (item == null) {
+            throw new ItemNotFoundException(itemId);
+        }
+
+        if (!item.isBorrowable()) {
+            throw ItemNotAvailableException.notBorrowable(itemId);
+        }
+
+        Loan currentLoan = activeLoans.get(itemId);
+        if (currentLoan == null) {
+            throw ReservationNotAllowedException.itemAvailable(itemId);
+        }
+
+        if (member.holdsItem(itemId)) {
+            throw ReservationNotAllowedException.alreadyHolds(memberId, itemId);
+        }
+
+        Deque<Member> queue = reservations.computeIfAbsent(itemId, k -> new ArrayDeque<>());
+        for (Member m : queue) {
+            if (m.getId().equals(memberId)) {
+                throw ReservationNotAllowedException.alreadyReserved(memberId, itemId);
+            }
+        }
+
+        queue.addLast(member);
     }
 
     public LibraryItem findItem(String id) {
